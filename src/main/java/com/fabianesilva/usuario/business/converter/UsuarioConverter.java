@@ -1,8 +1,8 @@
-package com.fabianesilva.usuario.infrastructure.business.converter;
+package com.fabianesilva.usuario.business.converter;
 
-import com.fabianesilva.usuario.infrastructure.business.dto.EnderecoDTO;
-import com.fabianesilva.usuario.infrastructure.business.dto.TelefoneDTO;
-import com.fabianesilva.usuario.infrastructure.business.dto.UsuarioDTO;
+import com.fabianesilva.usuario.business.dto.EnderecoDTO;
+import com.fabianesilva.usuario.business.dto.TelefoneDTO;
+import com.fabianesilva.usuario.business.dto.UsuarioDTO;
 import com.fabianesilva.usuario.infrastructure.entity.Endereco;
 import com.fabianesilva.usuario.infrastructure.entity.Telefone;
 import com.fabianesilva.usuario.infrastructure.entity.Usuario;
