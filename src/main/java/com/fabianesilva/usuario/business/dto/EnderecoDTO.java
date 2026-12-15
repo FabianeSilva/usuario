@@ -1,4 +1,4 @@
-package com.fabianesilva.usuario.infrastructure.business.dto;
+package com.fabianesilva.usuario.business.dto;
 
 import lombok.*;
 
